@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+
+<html lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@700;800&amp;family=Manrope:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#dadada",
+                        "primary": "#000000",
+                        "outline-variant": "#c6c6c6",
+                        "surface-bright": "#f9f9f9",
+                        "on-tertiary-container": "#ffffff",
+                        "outline": "#777777",
+                        "on-tertiary-fixed-variant": "#e4e2e1",
+                        "on-error-container": "#410002",
+                        "secondary": "#5f5e5e",
+                        "inverse-on-surface": "#f0f1f1",
+                        "on-tertiary": "#e4e2e1",
+                        "on-primary-fixed": "#ffffff",
+                        "inverse-primary": "#c6c6c6",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#e8e8e8",
+                        "primary-container": "#3b3b3b",
+                        "surface-variant": "#e2e2e2",
+                        "on-secondary-container": "#1b1c1c",
+                        "on-primary-fixed-variant": "#e2e2e2",
+                        "tertiary": "#3b3b3b",
+                        "on-surface": "#1a1c1c",
+                        "on-primary": "#e2e2e2",
+                        "background": "#f9f9f9",
+                        "on-tertiary-fixed": "#ffffff",
+                        "inverse-surface": "#2f3131",
+                        "secondary-container": "#d6d4d3",
+                        "tertiary-fixed-dim": "#474747",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#5f5e5e",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#c8c6c5",
+                        "tertiary-container": "#757474",
+                        "surface-container": "#eeeeee",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#474747",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#5e5e5e",
+                        "on-surface-variant": "#474747",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-primary-container": "#ffffff",
+                        "secondary-fixed-dim": "#adabaa",
+                        "primary-fixed": "#5e5e5e",
+                        "surface-container-low": "#f3f3f4",
+                        "on-secondary-fixed-variant": "#3c3b3b",
+                        "on-background": "#1a1c1c",
+                        "surface": "#f9f9f9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Kanit", "sans-serif"],
+                        "body": ["Kanit", "sans-serif"],
+                        "label": ["Kanit", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Kanit', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .headline-font {
+            font-family: 'Kanit', sans-serif;
+        }
+        .safe-top {
+            padding-top: env(safe-area-inset-top, 44px);
+        }
+        .safe-bottom {
+            padding-bottom: env(safe-area-inset-bottom, 34px);
+        }
+        .dynamic-island-spacing {
+            margin-top: 120px;
+        }
+    </style>
+<style>
+        body {
+            font-family: 'Kanit', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .headline-font {
+            font-family: 'Kanit', sans-serif;
+        }
+        .safe-top {
+            padding-top: env(safe-area-inset-top, 44px);
+        }
+        .safe-bottom {
+            padding-bottom: env(safe-area-inset-bottom, 34px);
+        }
+        .dynamic-island-spacing {
+            margin-top: 120px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface flex flex-col min-h-screen">
+<main class="flex-grow flex flex-col items-center justify-between px-8 safe-top safe-bottom">
+<div class="w-full flex flex-col items-center dynamic-island-spacing">
+<h1 class="headline-font text-6xl font-extrabold tracking-tighter text-primary leading-none">
+                Fate Lab
+            </h1>
+<p class="mt-4 text-on-surface-variant font-light tracking-[0.2em] uppercase text-[10px]">
+                พิสูจน์ศาสตร์แห่งโชคชะตา
+            </p>
+</div>
+<div class="w-full max-w-sm flex flex-col items-center mb-24 space-y-12">
+<div class="w-full space-y-4">
+<button class="w-full bg-primary text-on-primary h-14 flex items-center justify-center space-x-3 shadow-[0_12px_32px_0_rgba(26,28,28,0.06)] active:scale-[0.98] transition-transform rounded-full">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.66l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg>
+<span class="headline-font font-bold text-sm tracking-tight">Sign in with Google</span>
+</button>
+</div>
+<div class="flex flex-col items-center space-y-2 opacity-60">
+<p class="text-[11px] font-medium text-center text-on-surface-variant leading-relaxed">
+                    การเข้าใช้งานแสดงว่าคุณยอมรับ <br/>
+<a class="underline underline-offset-4 decoration-outline-variant" href="#">ข้อกำหนดการใช้งาน</a> และ <a class="underline underline-offset-4 decoration-outline-variant" href="#">นโยบายความเป็นส่วนตัว</a>
+</p>
+</div>
+</div>
+</main>
+<div class="fixed bottom-0 left-0 w-full p-12 pointer-events-none overflow-hidden h-64 -z-10">
+<div class="absolute -bottom-10 -right-10 w-48 h-48 border border-surface-container-highest rotate-12 opacity-50"></div>
+<div class="absolute -bottom-20 left-0 w-64 h-64 border border-surface-container-highest -rotate-45 opacity-30"></div>
+</div>
+</body></html>

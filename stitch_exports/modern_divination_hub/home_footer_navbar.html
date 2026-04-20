@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Celestial Oracle</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&amp;family=Manrope:wght@200;400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#410002",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#ffffff",
+                    "on-secondary-fixed-variant": "#3c3b3b",
+                    "surface-container-high": "#e8e8e8",
+                    "inverse-primary": "#c6c6c6",
+                    "tertiary-container": "#757474",
+                    "secondary": "#5f5e5e",
+                    "inverse-on-surface": "#f0f1f1",
+                    "primary-fixed": "#5e5e5e",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "tertiary-fixed-dim": "#474747",
+                    "tertiary": "#3b3b3b",
+                    "secondary-fixed-dim": "#adabaa",
+                    "on-primary-fixed": "#ffffff",
+                    "surface-bright": "#f9f9f9",
+                    "secondary-fixed": "#c8c6c5",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#f9f9f9",
+                    "on-secondary-container": "#1b1c1c",
+                    "tertiary-fixed": "#5f5e5e",
+                    "surface-container-low": "#f3f3f4",
+                    "primary-fixed-dim": "#474747",
+                    "on-surface-variant": "#474747",
+                    "on-primary": "#e2e2e2",
+                    "surface-dim": "#dadada",
+                    "on-primary-fixed-variant": "#e2e2e2",
+                    "surface-container": "#eeeeee",
+                    "on-tertiary": "#e4e2e1",
+                    "background": "#f9f9f9",
+                    "on-surface": "#1a1c1c",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#ffffff",
+                    "on-primary-container": "#ffffff",
+                    "on-background": "#1a1c1c",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#e4e2e1",
+                    "surface-tint": "#5e5e5e",
+                    "primary-container": "#3b3b3b",
+                    "error-container": "#ffdad6",
+                    "surface-variant": "#e2e2e2",
+                    "primary": "#000000",
+                    "surface-container-highest": "#e2e2e2",
+                    "secondary-container": "#d6d4d3",
+                    "outline-variant": "#c6c6c6",
+                    "outline": "#777777",
+                    "inverse-surface": "#2f3131"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Kanit", "sans-serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+        }
+        .kanit { font-family: 'Kanit', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased">
+<!-- TopAppBar Removed as requested (No branding/header text) -->
+<main class="px-6 max-w-md mx-auto pt-20 pb-24">
+<!-- Main Menu Cards (Bento Grid Style) -->
+<div class="grid grid-cols-2 gap-4 mb-12">
+<!-- Bazi Card -->
+<div class="group relative flex flex-col items-center justify-center p-8 bg-primary rounded-xl aspect-square cursor-pointer active:scale-95 transition-transform">
+<div class="absolute inset-0 opacity-10 pointer-events-none overflow-hidden rounded-xl">
+<img alt="Celestial" class="w-full h-full object-cover" data-alt="Abstract celestial alignment with subtle geometric lines and stars on a deep dark background, minimalist graphic style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmwxKfZXvwQ16IxdPO9GamFJFqLSiGUCWPj9-3KktTR17VyqeZKnLmjkHFGE9lI96HvMj0S4uIpYT4OrkcC0VUDgi9owgRdWFr2-dpSGzUJSrIyu0u1o5YRLSIKi_RIji6zbzMAa6_jLoXuvSkT0NwgScQr_EpdpsyEDSxI-Ss0odBNkuJqDK4rVeqBQSUCBT8uEDY4jxRtkng30prBtxAwsz38ZpqG_arJNR8NY0W3sRUVg81_CZWyL_uJkSf_yUkTbfUxClWfFQ"/>
+</div>
+<span class="material-symbols-outlined text-[#ffffff] text-5xl mb-4" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<h2 class="kanit text-[#ffffff] text-xl font-bold">ดูดวง Bazi</h2>
+<p class="kanit text-[#ffffff]/60 text-xs font-light tracking-wide uppercase mt-1">Metaphysics</p>
+</div>
+<!-- Tarot Card -->
+<div class="group relative flex flex-col items-center justify-center p-8 bg-surface-container-lowest rounded-xl aspect-square border border-outline-variant/10 cursor-pointer active:scale-95 transition-transform shadow-[0_12px_32px_0_rgba(26,28,28,0.04)]">
+<div class="absolute inset-0 opacity-5 pointer-events-none overflow-hidden rounded-xl">
+<img alt="Tarot Pattern" class="w-full h-full object-cover" data-alt="Subtle pattern of vintage tarot card line art on a clean white paper texture background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChx8EtmX-vYpVQQx2BS7OIOTotVTGIcXZUStrEgOdGPPTIYBCYmSmVhQ_xVg6tIDaMVLknIYN4UxXAVOOrtA3hczJSw11BinQLvKpnpAxRx90XalWeMMXtfFoSt_Fwr1Y2YAxT-x1x05c5sXHDPDHf5snQAlfggxbSvQxpLTaAAMU00Hk0NQPLT53OOgK5CIW76LZmxz2U-V7TfgVybH_5N5RJI2pUTcwQGMTc9Ah9PmyfJl9PyzuKtppHfUPrRJ-kSCTH1IiIpsI"/>
+</div>
+<span class="material-symbols-outlined text-primary text-5xl mb-4" data-icon="style" style="font-variation-settings: 'FILL' 1;">style</span>
+<h2 class="kanit text-primary text-xl font-bold">ดูไพ่ทาโร่</h2>
+<p class="kanit text-outline text-xs font-light tracking-wide uppercase mt-1">Divination</p>
+</div>
+</div>
+<!-- Community Section -->
+<section>
+<div class="flex items-center justify-between mb-6">
+<h3 class="kanit text-lg font-bold text-primary tracking-tight">กระทู้ล่าสุด</h3>
+<span class="kanit text-sm text-outline hover:text-primary transition-colors cursor-pointer">ดูทั้งหมด</span>
+</div>
+<div class="space-y-4">
+<!-- Blog Item 1 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl flex gap-4 items-start shadow-[0_4px_12px_0_rgba(0,0,0,0.02)] border-b border-surface-container-low">
+<div class="w-20 h-20 rounded-lg overflow-hidden flex-shrink-0">
+<img alt="Blog Post 1" class="w-full h-full object-cover" data-alt="Vibrant nebula in deep space with glowing stars and gaseous clouds in purple and gold tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgkA6BT9o_NLMnlQZvluEzS_N2KzzaqhyTKSPHuYZgRYrcNX60uZQbDAhiQMN0xK3LmOKXAsba7gKBnLdXRHZNd4aWfUOdLEMeTg6o9foFTV_a_ElGQ8CmiFSUEVP1_w79CHvqXUkld-6YTAQWOtAb92n3VhSxBDk-NtemQZhNf3ETEcVetwrEiU06PcnD_4n6jO07_ix9MAmU6LMmQlASIu8x7FyK2xhZ7Q5Q7oZ53mG-gngIsjJzJSiLgAkuSKN7KHevxG1Si24"/>
+</div>
+<div class="flex flex-col justify-between h-20">
+<h4 class="kanit text-sm font-semibold leading-tight line-clamp-2 text-on-surface">เคล็ดลับการจัดโต๊ะทำงานตามหลักฮวงจุ้ยปี 2567</h4>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xs text-outline" data-icon="schedule">schedule</span>
+<span class="manrope text-[10px] text-outline uppercase tracking-widest">2 hours ago</span>
+</div>
+</div>
+</div>
+<!-- Blog Item 2 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl flex gap-4 items-start shadow-[0_4px_12px_0_rgba(0,0,0,0.02)] border-b border-surface-container-low">
+<div class="w-20 h-20 rounded-lg overflow-hidden flex-shrink-0">
+<img alt="Blog Post 2" class="w-full h-full object-cover" data-alt="Minimalist top view of various crystals and gemstones on a neutral grey stone surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzFQ0bA1Oabi57E1IansjEvkCeN_kq3UFUUTizxPmSnqolCkz459sDvQdSv1qMUVnsqDe-V9A4bu_Gb9R0NwYpwmMknTRiECxGNt8bwXhxijCfHv0a8d8jFrM1mrfzMJJNP3LKoNb6c-BvOm0EVTxMwZVxaf5YEe1Dm-vJz1nfO5Ve0llZHgpH49amPkuSSH4dm0A-LU5cqLApzU-1F-8eqrtpF40Esq8JMvUlKNwPvww2lVM_GWREcsvC7VhEicKfWACyKooXvuY"/>
+</div>
+<div class="flex flex-col justify-between h-20">
+<h4 class="kanit text-sm font-semibold leading-tight line-clamp-2 text-on-surface">ความหมายของไพ่ The High Priestess ในเรื่องความรัก</h4>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xs text-outline" data-icon="schedule">schedule</span>
+<span class="manrope text-[10px] text-outline uppercase tracking-widest">5 hours ago</span>
+</div>
+</div>
+</div>
+<!-- Blog Item 3 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl flex gap-4 items-start shadow-[0_4px_12px_0_rgba(0,0,0,0.02)] border-b border-surface-container-low">
+<div class="w-20 h-20 rounded-lg overflow-hidden flex-shrink-0">
+<img alt="Blog Post 3" class="w-full h-full object-cover" data-alt="Full moon shining brightly through dark wispy clouds at midnight, high contrast black and white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzOXSncRWM1QVCyWwtgsDsFTcsuRLAZCwkTytJ8VlFUdxVuF2gDRiHN_Ew1zwcrA2MtTX_cZI4Vt6VDNoF6bYhbsryYRJllh6lbuv3FPQmL_dGYPi3--rRDXUf9jN2Y3oPBuOH4w2kPxe40UFDaer1aSLitXVfZ7U1fL-5AcbZaeg20XbMkMOjK2UGQAvvhEfuI_mugJOF3UtyFU1lojtNzPWfpZbP4ZXhaKl9AEvXqKsNBHN62hA_aXCUYm9szFReWULH4sK_DgI"/>
+</div>
+<div class="flex flex-col justify-between h-20">
+<h4 class="kanit text-sm font-semibold leading-tight line-clamp-2 text-on-surface">เช็กดวงรายสัปดาห์ 12 ราศี ใครจะรุ่งใครจะร่วง</h4>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xs text-outline" data-icon="schedule">schedule</span>
+<span class="manrope text-[10px] text-outline uppercase tracking-widest">Yesterday</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main><nav class="fixed bottom-0 left-0 right-0 bg-white border-t border-surface-container shadow-[0_-4px_16px_0_rgba(0,0,0,0.04)] pb-safe-area z-50">
+<div class="max-w-md mx-auto flex items-center justify-around h-16">
+<button class="flex flex-col items-center justify-center w-full h-full text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="kanit text-[10px] font-medium mt-0.5">หน้าแรก</span>
+</button>
+<button class="flex flex-col items-center justify-center w-full h-full text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="kanit text-[10px] font-medium mt-0.5">โปรไฟล์</span>
+</button>
+</div>
+</nav>
+<!-- Bottom Navigation Bar removed as requested -->
+</body></html>
